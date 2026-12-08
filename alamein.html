@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>El Alamein</title>
+
+  <!-- الملفات التي تم رب الصفحه بها  -->
+
+  <!-- ملف تنسيق الشريط العلوي -->
+  <link rel="stylesheet" href="css/base-header-footer.css" />
+
+  <!-- ملف تنسيق الصفحه -->
+  <link rel="stylesheet" href="css/gover.css" />
+
+  <!-- رابط الخط من googlefont -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+  <!-- رابط الخط من googlefont -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- رابط الخط من googlefont -->
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet" />
+
+  <!-- رابط الخط من googlefont -->
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=search" />
+
+  <style>
+    /* ضبط حجم صور الفنادق والمطاعم عشان الأزرار تفضل ظاهرة */
+    .content .slide-show .hotels .hotel img,
+    .content .slide-show .restorants .restorant img {
+      height: 285px;
+      object-fit: cover;
+    }
+    /* خلي الضغط في أي مكان على الزرار يفتح اللينك */
+    .content .slide-show .hotels .hotel .hotel-b button,
+    .content .slide-show .restorants .restorant .restorant-b button {
+      padding: 0;
+    }
+    .content .slide-show .hotels .hotel .hotel-b button a,
+    .content .slide-show .restorants .restorant .restorant-b button a {
+      display: block;
+      padding: 10px 20px;
+      text-decoration: none;
+    }
+
+
+    /* توزيع 6 أماكن داخل الصفحة */
+    .content .landmark .image1 { top: 8%; right: 3%; width: 170px; height: 170px; }
+    .content .landmark .image2 { top: 54%; right: 19%; width: 170px; height: 170px; }
+    .content .landmark .image3 { top: 8%; right: 35%; width: 170px; height: 170px; }
+    .content .landmark .image4 { top: 54%; right: 51%; width: 170px; height: 170px; }
+    .content .landmark .image5 { top: 8%; right: 67%; width: 170px; height: 170px; }
+    .content .landmark .image6 { top: 54%; right: 83%; width: 170px; height: 170px; }
+
+    /* الفيديو في الخانة الأخيرة (بحيرة التمساح) */
+    .content .landmark div video {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      display: block;
+      border-radius: 5px;
+    }
+    /* اسم الفندق تحت صورته */
+    .content .slide-show .hotels .hotel img,
+    .content .slide-show .restorants .restorant img { height: 245px; }
+    .content .slide-show .hotels .hotel .hotel-name,
+    .content .slide-show .restorants .restorant .restorant-name {
+      margin: 6px 0 0;
+      font-size: 15px;
+      font-weight: 600;
+      text-align: center;
+    }
+  </style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FEA116'/%3E%3Cpath fill='white' d='M3 25 13 8l10 17z'/%3E%3Cpath fill='white' fill-opacity='.7' d='M14 25 22 12l8 13z'/%3E%3C/svg%3E">
+</head>
+
+<body>
+  <!-- sart header -->
+
+  <div id="header">
+    <div class="logo">
+      <!-- رابط الصفح الام -->
+      <a href="index.html">Laffa</a>
+    </div>
+
+    <nav>
+      <ul class="nav-content">
+        <li>
+          <!-- رابط الصفحة الام -->
+          <a href="index.html">Home</a>
+        </li>
+
+        <li>
+          <!-- رابط صفحة المعلومات عنا -->
+          <a href="about.html">About</a>
+        </li>
+
+        <li>
+          <!-- رابط صفحة التواصل معنا -->
+          <a href="contact.html">Contact</a>
+        </li>
+
+        <li>
+          <!-- رابط صفحة المحافظات  -->
+          <a href="Travel.html">Discover</a>
+        </li>
+
+        <li>
+          <!-- رابط صفحة الحجز -->
+          <a href="Login.html">Login</a>
+        </li>
+
+        <li>
+                        <!-- رابط صفحة المحافظات  -->
+                        <a href="transport\trans.html">Transport</a>
+                    </li>
+      </ul>
+    </nav>
+
+   
+  </div>
+
+  <!-- end header -->
+
+  <!-- start landing -->
+  <div class="landing-contaner">
+    <div class="landing-pg">
+      <img src="" alt="">
+    </div>
+    <div class="item-grid">
+      <div class="gover-name">El Alamein</div>
+      <div class="gover-image"><img src="img/elsokhna/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-New-Alamein-City-.jpg" alt=""></div>
+      <div class="gover-discreption"> El Alamein is a city on the Mediterranean coast, about 105 km west of Alexandria. It is world-famous for the battles of 1942 during the Second World War, and the area is full of museums and memorials. Today it also includes New Alamein City, a modern coastal city with towers, wide beaches and marinas. </div>
+    </div>
+  </div>
+
+
+  <!-- end landing -->
+
+  <!-- stat content  -->
+
+  <div class="content">
+    <div class="title">
+      <h1>let's take you in the tour around this city</h1>
+    </div>
+
+    <div class="landmark">
+      <div class="image1">
+        <!-- صورة الموقع السياحي 1 -->
+        <img src="./img/img-gover/img-alamein/war_museum.jpg" alt="El Alamein War Museum" onerror="this.onerror=null;this.src='img/elsokhna/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-New-Alamein-City-.jpg'" />
+      </div>
+
+      <div class="image2">
+        <!-- صورة الموقع السياحي 2 -->
+        <img src="./img/img-gover/img-alamein/commonwealth_cemetery.jpg" alt="Commonwealth War Cemetery" onerror="this.onerror=null;this.src='img/elsokhna/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-New-Alamein-City-.jpg'" />
+      </div>
+
+      <div class="image3">
+        <!-- صورة الموقع السياحي 3 -->
+        <img src="./img/img-gover/img-alamein/german_memorial.jpg" alt="German War Memorial" onerror="this.onerror=null;this.src='img/elsokhna/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-New-Alamein-City-.jpg'" />
+      </div>
+
+      <div class="image4">
+        <!-- صورة الموقع السياحي 4 -->
+        <img src="./img/img-gover/img-alamein/italian_memorial.jpg" alt="Italian War Memorial" onerror="this.onerror=null;this.src='img/elsokhna/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-New-Alamein-City-.jpg'" />
+      </div>
+
+      <div class="image5">
+        <!-- صورة الموقع السياحي 5 -->
+        <img src="./img/img-gover/img-alamein/new_alamein_city.jpg" alt="New Alamein City" onerror="this.onerror=null;this.src='img/elsokhna/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-New-Alamein-City-.jpg'" />
+      </div>
+
+      <div class="image6">
+        <!-- صورة الموقع السياحي 6 -->
+        <img src="./img/img-gover/img-alamein/marina_marassi.jpg" alt="Marina Marassi" onerror="this.onerror=null;this.src='img/elsokhna/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-New-Alamein-City-.jpg'" />
+      </div>
+
+      <div class="descriotion">
+        <div class="des1">
+          <!-- اسم الموقع السياحي  -->
+          <p class="land-name">El Alamein War Museum</p>
+
+          <!-- وصف المعلم السياحي -->
+          <p class="land-des">
+            The El Alamein Military Museum displays weapons, uniforms, maps and models from the battles fought here in 1942. It is the best first stop to understand what happened in the area and why it matters in history.
+          </p>
+          <button class="btn"><a href="">see more</a></button>
+        </div>
+      </div>
+
+      <div class="descriotion">
+        <div class="des2">
+          <!-- اسم الموقع السياحي  -->
+          <p class="land-name">Commonwealth War Cemetery</p>
+
+          <!-- وصف المعلم السياحي -->
+          <p class="land-des">
+            The El Alamein War Cemetery is the resting place of thousands of Commonwealth soldiers who died in the North African campaign. Rows of simple white headstones face the sea, and the place has a very quiet and respectful atmosphere.
+          </p>
+          <button class="btn"><a href="">see more</a></button>
+        </div>
+      </div>
+
+      <div class="descriotion">
+        <div class="des3">
+          <!-- اسم الموقع السياحي  -->
+          <p class="land-name">German War Memorial</p>
+
+          <!-- وصف المعلم السياحي -->
+          <p class="land-des">
+            The German War Memorial stands on a hill and looks like a fortress-style tower. It honours the German soldiers who lost their lives in the desert war, and it offers wide views over the coast.
+          </p>
+          <button class="btn"><a href="">see more</a></button>
+        </div>
+      </div>
+
+      <div class="descriotion">
+        <div class="des4">
+          <!-- اسم الموقع السياحي  -->
+          <p class="land-name">Italian War Memorial</p>
+
+          <!-- وصف المعلم السياحي -->
+          <p class="land-des">
+            The Italian War Memorial is a tall tower-style monument that holds the remains of Italian soldiers who died in the battles of El Alamein. It stands on a ridge near the sea and is easy to combine with the other memorials.
+          </p>
+          <button class="btn"><a href="">see more</a></button>
+        </div>
+      </div>
+
+      <div class="descriotion">
+        <div class="des5">
+          <!-- اسم الموقع السياحي  -->
+          <p class="land-name">New Alamein City</p>
+
+          <!-- وصف المعلم السياحي -->
+          <p class="land-des">
+            New Alamein City is a modern coastal city with high-rise towers, wide beaches, shops and entertainment areas, including the Latin District. It shows a very different side of the area from its war history.
+          </p>
+          <button class="btn"><a href="">see more</a></button>
+        </div>
+      </div>
+
+      <div class="descriotion">
+        <div class="des6">
+          <!-- اسم الموقع السياحي  -->
+          <p class="land-name">Marina Marassi</p>
+
+          <!-- وصف المعلم السياحي -->
+          <p class="land-des">
+            Marina Marassi is a waterfront marina with cafés, restaurants and boats, and it is one of the liveliest places on this part of the north coast, especially on summer evenings.
+          </p>
+          <button class="btn"><a href="">see more</a></button>
+        </div>
+      </div>
+
+      <img src="./img/img-about/about-1.jpg" alt="" id="bg-image" />
+    </div>
+
+    <!-- start hotels -->
+
+    <div class="hotel-title">
+      <h1>don't forget to chek our <span> hotels</span></h1>
+    </div>
+
+    <div class="slide-show">
+      <div class="hotels">
+        <div class="hotel">
+          <!--صورة الفندق -->
+          <img class="slide-h" src="img/alamein/hotel1.jpg" alt="Rixos Premium Alamein" onerror="this.onerror=null;this.src='img/elsokhna/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-New-Alamein-City-.jpg'" />
+          <p class="hotel-name">Rixos Premium Alamein</p>
+
+          <div class="hotel-b">
+            <button><a href="https://www.booking.com/searchresults.html?ss=Rixos+Premium+Alamein+El+Alamein" target="_blank" rel="noopener">book</a></button>
+
+            <button><a href="https://www.booking.com/searchresults.html?ss=Rixos+Premium+Alamein+El+Alamein" target="_blank" rel="noopener">details</a></button>
+          </div>
+        </div>
+
+        <div class="hotel">
+          <!--صورة الفندق -->
+          <img class="slide-h" src="img/alamein/hotel2.jpg" alt="Address Marassi Golf Resort" onerror="this.onerror=null;this.src='img/elsokhna/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-New-Alamein-City-.jpg'" />
+          <p class="hotel-name">Address Marassi Golf Resort</p>
+
+          <div class="hotel-b">
+            <button><a href="https://www.booking.com/searchresults.html?ss=Address+Marassi+Golf+Resort+El+Alamein" target="_blank" rel="noopener">book</a></button>
+
+            <button><a href="https://www.booking.com/searchresults.html?ss=Address+Marassi+Golf+Resort+El+Alamein" target="_blank" rel="noopener">details</a></button>
+          </div>
+        </div>
+
+        <div class="hotel">
+          <!--صورة الفندق -->
+          <img class="slide-h" src="img/alamein/hotel3.jpg" alt="Address Beach Resort Marassi" onerror="this.onerror=null;this.src='img/elsokhna/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-New-Alamein-City-.jpg'" />
+          <p class="hotel-name">Address Beach Resort Marassi</p>
+
+          <div class="hotel-b">
+            <button><a href="https://www.booking.com/searchresults.html?ss=Address+Beach+Resort+Marassi+El+Alamein" target="_blank" rel="noopener">book</a></button>
+
+            <button><a href="https://www.booking.com/searchresults.html?ss=Address+Beach+Resort+Marassi+El+Alamein" target="_blank" rel="noopener">details</a></button>
+          </div>
+        </div>
+
+        <div class="hotel">
+          <!--صورة الفندق -->
+          <img class="slide-h" src="img/alamein/hotel4.jpg" alt="Al Alamein Hotel" onerror="this.onerror=null;this.src='img/elsokhna/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-New-Alamein-City-.jpg'" />
+          <p class="hotel-name">Al Alamein Hotel</p>
+
+          <div class="hotel-b">
+            <button><a href="https://www.booking.com/searchresults.html?ss=Al+Alamein+Hotel+El+Alamein" target="_blank" rel="noopener">book</a></button>
+
+            <button><a href="https://www.booking.com/searchresults.html?ss=Al+Alamein+Hotel+El+Alamein" target="_blank" rel="noopener">details</a></button>
+          </div>
+        </div>
+
+        <div class="hotel">
+          <!--صورة الفندق -->
+          <img class="slide-h" src="img/alamein/hotel5.jpg" alt="Tolip North Coast Hotel" onerror="this.onerror=null;this.src='img/elsokhna/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-New-Alamein-City-.jpg'" />
+          <p class="hotel-name">Tolip North Coast Hotel</p>
+
+          <div class="hotel-b">
+            <button><a href="https://www.booking.com/searchresults.html?ss=Tolip+North+Coast+Hotel+El+Alamein" target="_blank" rel="noopener">book</a></button>
+
+            <button><a href="https://www.booking.com/searchresults.html?ss=Tolip+North+Coast+Hotel+El+Alamein" target="_blank" rel="noopener">details</a></button>
+          </div>
+        </div>
+
+        <div class="hotel">
+          <!--صورة الفندق -->
+          <img class="slide-h" src="img/alamein/hotel6.jpg" alt="Palma Bay Rotana Resort" onerror="this.onerror=null;this.src='img/elsokhna/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-New-Alamein-City-.jpg'" />
+          <p class="hotel-name">Palma Bay Rotana Resort</p>
+
+          <div class="hotel-b">
+            <button><a href="https://www.booking.com/searchresults.html?ss=Palma+Bay+Rotana+Resort+El+Alamein" target="_blank" rel="noopener">book</a></button>
+
+            <button><a href="https://www.booking.com/searchresults.html?ss=Palma+Bay+Rotana+Resort+El+Alamein" target="_blank" rel="noopener">details</a></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <!-- زر تنقل بين الصور -->
+        <button id="prev1">&#9664;</button>
+
+        <!-- زر تنقل بين الصور -->
+        <button id="next1">&#9654;</button>
+      </div>
+    </div>
+
+    <!-- end hotels -->
+
+    <!-- start restorant -->
+
+    <div class="restorant-title">
+      <h1>Best <span>Restaurants</span> In the city</h1>
+    </div>
+
+    <div class="slide-show">
+      <div class="restorants">
+        <div class="restorant">
+          <!--صورة مطعم -->
+          <img class="slide-r" src="img/alamein/restaurant1.jpg" alt="Seafood Restaurants" onerror="this.onerror=null;this.src='img/elsokhna/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-New-Alamein-City-.jpg'" />
+          <p class="restorant-name">Seafood Restaurants</p>
+
+          <div class="restorant-b">
+            <button><a href="https://www.google.com/maps/search/Seafood%20Restaurants%20in%20El%20Alamein%20Egypt" target="_blank" rel="noopener">book</a></button>
+
+            <button><a href="https://www.google.com/maps/search/Seafood%20Restaurants%20in%20El%20Alamein%20Egypt" target="_blank" rel="noopener">details</a></button>
+          </div>
+        </div>
+
+        <div class="restorant">
+          <!--صورة مطعم -->
+          <img class="slide-r" src="img/alamein/restaurant2.jpg" alt="Egyptian Food" onerror="this.onerror=null;this.src='img/elsokhna/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-New-Alamein-City-.jpg'" />
+          <p class="restorant-name">Egyptian Food</p>
+
+          <div class="restorant-b">
+            <button><a href="https://www.google.com/maps/search/Egyptian%20Food%20in%20El%20Alamein%20Egypt" target="_blank" rel="noopener">book</a></button>
+
+            <button><a href="https://www.google.com/maps/search/Egyptian%20Food%20in%20El%20Alamein%20Egypt" target="_blank" rel="noopener">details</a></button>
+          </div>
+        </div>
+
+        <div class="restorant">
+          <!--صورة مطعم -->
+          <img class="slide-r" src="img/alamein/restaurant3.jpg" alt="Grills & BBQ" onerror="this.onerror=null;this.src='img/elsokhna/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-New-Alamein-City-.jpg'" />
+          <p class="restorant-name">Grills & BBQ</p>
+
+          <div class="restorant-b">
+            <button><a href="https://www.google.com/maps/search/Grills%20%26%20BBQ%20in%20El%20Alamein%20Egypt" target="_blank" rel="noopener">book</a></button>
+
+            <button><a href="https://www.google.com/maps/search/Grills%20%26%20BBQ%20in%20El%20Alamein%20Egypt" target="_blank" rel="noopener">details</a></button>
+          </div>
+        </div>
+
+        <div class="restorant">
+          <!--صورة مطعم -->
+          <img class="slide-r" src="img/alamein/restaurant4.jpg" alt="Cafés & Desserts" onerror="this.onerror=null;this.src='img/elsokhna/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-New-Alamein-City-.jpg'" />
+          <p class="restorant-name">Cafés & Desserts</p>
+
+          <div class="restorant-b">
+            <button><a href="https://www.google.com/maps/search/Caf%C3%A9s%20%26%20Desserts%20in%20El%20Alamein%20Egypt" target="_blank" rel="noopener">book</a></button>
+
+            <button><a href="https://www.google.com/maps/search/Caf%C3%A9s%20%26%20Desserts%20in%20El%20Alamein%20Egypt" target="_blank" rel="noopener">details</a></button>
+          </div>
+        </div>
+
+        <div class="restorant">
+          <!--صورة مطعم -->
+          <img class="slide-r" src="img/alamein/restaurant5.jpg" alt="Breakfast Spots" onerror="this.onerror=null;this.src='img/elsokhna/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-New-Alamein-City-.jpg'" />
+          <p class="restorant-name">Breakfast Spots</p>
+
+          <div class="restorant-b">
+            <button><a href="https://www.google.com/maps/search/Breakfast%20Spots%20in%20El%20Alamein%20Egypt" target="_blank" rel="noopener">book</a></button>
+
+            <button><a href="https://www.google.com/maps/search/Breakfast%20Spots%20in%20El%20Alamein%20Egypt" target="_blank" rel="noopener">details</a></button>
+          </div>
+        </div>
+
+        <div class="restorant">
+          <!--صورة مطعم -->
+          <img class="slide-r" src="img/alamein/restaurant6.jpg" alt="Fast Food & Casual" onerror="this.onerror=null;this.src='img/elsokhna/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-New-Alamein-City-.jpg'" />
+          <p class="restorant-name">Fast Food & Casual</p>
+
+          <div class="restorant-b">
+            <button><a href="https://www.google.com/maps/search/Fast%20Food%20%26%20Casual%20in%20El%20Alamein%20Egypt" target="_blank" rel="noopener">book</a></button>
+
+            <button><a href="https://www.google.com/maps/search/Fast%20Food%20%26%20Casual%20in%20El%20Alamein%20Egypt" target="_blank" rel="noopener">details</a></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <!-- زر تنقل بين الصور -->
+        <button id="prev2">&#9664;</button>
+
+        <!-- زر تنقل بين الصور -->
+        <button id="next2">&#9654;</button>
+      </div>
+    </div>
+
+    <!-- end restorant -->
+
+    <!-- Footer Start -->
+    <footer class="footer">
+      <div class="footer-container">
+          <div class="footer-section">
+              <div class="footer-logo">
+                  Laffa
+              </div>
+              <p>Discover the world with our affordable prices and unique travel plans that suit all tastes and
+                  budgets.</p>
+          </div>
+
+          <div class="footer-section">
+              <h4>Quick Links</h4>
+              <ul class="footer-links">
+                  <li><a href="Login.html"><i class="fas fa-angle-right"></i> login</a></li>
+                  <li><a href="Travel.html"><i class="fas fa-angle-right"></i> Discover</a></li>
+                  <li><a href="about.html"><i class="fas fa-angle-right"></i> About us</a></li>
+                  <li><a href="contact.html"><i class="fas fa-angle-right"></i> contact</a></li>
+              </ul>
+          </div>
+
+          <div class="footer-section">
+              <h4>Contact Us</h4>
+              <div class="contact-info">
+                  <div>
+                      <i class="fas fa-envelope"></i>
+                      Laffa@gmail.com
+                  </div>
+                  <div>
+                      <i class="fas fa-phone"></i>
+                      01005217024
+                  </div>
+                  <div>
+                      <i class="fas fa-map-marker-alt"></i>
+                      ECCAT
+                  </div>
+              </div>
+          </div>
+
+          <div class="footer-section">
+              <h4>Follow Us</h4>
+              <ul class="wrapper">
+                  <li class="icon facebook">
+                      <a href="https://www.facebook.com/people/Laffa-X/100067446610885/?rdid=8HOwAJ551biZXkLF&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F16XmNqVaWR%2F">
+                          <span class="tooltip">Facebook</span>
+                      <svg viewBox="0 0 320 512" height="1.2em" fill="currentColor"
+                          xmlns="http://www.w3.org/2000/svg">
+                          <path
+                              d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z">
+                          </path>
+                      </svg>
+                      </a>
+                  </li>
+                  <li class="icon twitter">
+                      <a href="https://x.com/keshokamel?t=vynl1MfbUn2">
+                          <span class="tooltip">Twitter</span>
+                      <svg height="1.8em" fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"
+                          class="twitter">
+                          <path
+                              d="M42,12.429c-1.323,0.586-2.746,0.977-4.247,1.162c1.526-0.906,2.7-2.351,3.251-4.058c-1.428,0.837-3.01,1.452-4.693,1.776C34.967,9.884,33.05,9,30.926,9c-4.08,0-7.387,3.278-7.387,7.32c0,0.572,0.067,1.129,0.193,1.67c-6.138-0.308-11.582-3.226-15.224-7.654c-0.64,1.082-1,2.349-1,3.686c0,2.541,1.301,4.778,3.285,6.096c-1.211-0.037-2.351-0.374-3.349-0.914c0,0.022,0,0.055,0,0.086c0,3.551,2.547,6.508,5.923,7.181c-0.617,0.169-1.269,0.263-1.941,0.263c-0.477,0-0.942-0.054-1.392-0.135c0.94,2.902,3.667,5.023,6.898,5.086c-2.528,1.96-5.712,3.134-9.174,3.134c-0.598,0-1.183-0.034-1.761-0.104C9.268,36.786,13.152,38,17.321,38c13.585,0,21.017-11.156,21.017-20.834c0-0.317-0.01-0.633-0.025-0.945C39.763,15.197,41.013,13.905,42,12.429">
+                          </path>
+                      </svg>
+                      </a>
+                  </li>
+                  <li class="icon instagram">
+                     <a href="https://www.instagram.com/Laffa57/?utm_source=qr%24igsh%3DMxczc3Fkb2xvNWcxcg%3D%3D#">
+                      <span class="tooltip">Instagram</span>
+                      <svg xmlns="http://www.w3.org/2000/svg" height="1.2em" fill="currentColor"
+                          class="bi bi-instagram" viewBox="0 0 16 16">
+                          <path
+                              d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z">
+                          </path>
+                      </svg>
+                     </a>
+                  </li>
+              </ul>
+          </div>
+      </div>
+
+      <div class="copyright">
+          © 2026 Laffa. All rights reserved
+      </div>
+  </footer>
+  <!-- Footer End -->
+
+
+  </div>
+
+  <!-- end content  -->
+
+  <!-- رابط ملف ال جافاسكريبت الذي يحتوي علي معظم اوامر الصفحه -->
+  <script>
+    (function () {
+      var landmark = document.querySelector(".landmark");
+      if (!landmark) return;
+
+      var bg = document.getElementById("bg-image");
+      var bgOriginal = bg ? bg.src : "";
+      var tiles = [], descs = [], pics = [];
+
+      // نجمع الصور والأوصاف تلقائيًا (image1, image2 ... و des1, des2 ...)
+      for (var i = 1; landmark.querySelector(".image" + i); i++) {
+        tiles.push(landmark.querySelector(".image" + i));
+        pics.push(landmark.querySelector(".image" + i).querySelector("img, video"));
+        var d = landmark.querySelector(".des" + i);
+        descs.push(d ? d.parentElement : null);
+      }
+
+      var current = -1;                 // الصورة المفتوحة حاليًا
+      var timer = null;                 // تأخير بسيط عشان ما تتفتحش بالغلط
+      var canHover = window.matchMedia && window.matchMedia("(hover: hover)").matches;
+
+      function setBackground(src, show) {
+        if (!bg) return;
+        bg.classList.add("hidden");
+        setTimeout(function () {
+          bg.src = src;
+          bg.style.display = show ? "block" : "none";
+          bg.classList.remove("hidden");
+        }, 200);
+      }
+
+      function activate(n) {
+        if (current === n) return;
+        if (current !== -1) deactivate();
+        current = n;
+        tiles.forEach(function (t, j) {
+          if (j === n) { t.classList.add("active"); t.style.pointerEvents = "auto"; }
+          else { t.classList.add("goright"); t.style.pointerEvents = "none"; }
+        });
+        if (descs[n]) descs[n].classList.add("aber");
+        var pic = pics[n];
+        if (pic && pic.tagName === "VIDEO") { pic.muted = false; var p = pic.play(); if (p && p.catch) p.catch(function () {}); }
+        setBackground(pic ? (pic.tagName === "VIDEO" ? pic.poster : pic.src) : bgOriginal, true);
+      }
+
+      function deactivate() {
+        if (current === -1) return;
+        var n = current;
+        current = -1;
+        tiles.forEach(function (t) {
+          t.classList.remove("active");
+          t.classList.remove("goright");
+          t.style.pointerEvents = "";
+        });
+        if (descs[n]) descs[n].classList.remove("aber");
+        if (pics[n] && pics[n].tagName === "VIDEO") pics[n].muted = true;
+        setBackground(bgOriginal, false);
+      }
+
+      tiles.forEach(function (tile, n) {
+        if (canHover) {
+          // الكمبيوتر: أول ما الماوس يجي على الصورة تكبر
+          tile.addEventListener("mouseenter", function () {
+            clearTimeout(timer);
+            timer = setTimeout(function () { activate(n); }, 120);
+          });
+          tile.addEventListener("mouseleave", function () { clearTimeout(timer); });
+        } else {
+          // الموبايل: بالضغط
+          tile.addEventListener("click", function () {
+            if (current === n) deactivate(); else activate(n);
+          });
+        }
+      });
+
+      // أول ما الماوس يخرج من منطقة الأماكن، ترجع الصور لحالتها
+      if (canHover) landmark.addEventListener("mouseleave", function () {
+        clearTimeout(timer);
+        deactivate();
+      });
+
+      // خلفية ال landing
+      var landBg = document.querySelector(".landing-pg img");
+      var goveImg = document.querySelector(".gover-image img");
+      if (landBg && goveImg) landBg.src = goveImg.src;
+    })();
+
+    // ربط الأزرار الفاضية (see more / book / details) بلينكات حقيقية
+    (function () {
+      var gov = document.querySelector(".gover-name");
+      var city = gov ? gov.textContent.trim() : "Egypt";
+      var maps = "https://www.google.com/maps/search/";
+      var booking = "https://www.booking.com/searchresults.html?ss=" + encodeURIComponent(city + ", Egypt");
+
+      function isEmpty(a) {
+        var h = a.getAttribute("href");
+        return h === null || h === "" || h === "#";
+      }
+      function setLink(a, url) {
+        if (!isEmpty(a)) return;
+        a.href = url;
+        a.target = "_blank";
+        a.rel = "noopener";
+      }
+
+      // see more: بحث الخريطة عن اسم المكان
+      document.querySelectorAll(".landmark .descriotion > div").forEach(function (box) {
+        var name = box.querySelector(".land-name");
+        var a = box.querySelector(".btn a");
+        if (name && a) setLink(a, maps + encodeURIComponent(name.textContent.trim() + " " + city));
+      });
+
+      // الفنادق: Booking.com
+      document.querySelectorAll(".hotels .hotel-b a").forEach(function (a) { setLink(a, booking); });
+
+      // المطاعم: بحث الخريطة
+      document.querySelectorAll(".restorants .restorant-b a").forEach(function (a) {
+        setLink(a, maps + encodeURIComponent("restaurants in " + city + " Egypt"));
+      });
+
+      // الضغط في أي مكان على الزرار (مش على الكلمة بس) يفتح اللينك
+      document.querySelectorAll(".btn, .hotel-b button, .restorant-b button").forEach(function (btn) {
+        btn.addEventListener("click", function (e) {
+          var a = btn.querySelector("a");
+          if (a && a.getAttribute("href") && e.target !== a) a.click();
+        });
+      });
+    })();
+  </script>
+
+  <!-- رابط ملف الجافاسكريبت الذي يحتوي علي اوامر تحريك ال slide show -->
+  <script src="./js/slider.js"></script>
+    <!-- تمييز الصفحة الحالية في القائمة -->
+    <script>
+        (function () {
+            var page = location.pathname.split("/").pop().replace(".html", "").toLowerCase() || "index";
+            var places = ["travel", "cairo", "giza", "alex", "aswan", "luxor", "sharm", "gada", "fayoum", "ismailia", "sokhna", "matrouh", "alamein", "marsaalam", "gouna", "siwa", "dahab", "portsaid"];
+            if (places.indexOf(page) !== -1) page = "travel";
+            document.querySelectorAll(".nav-content a").forEach(function (a) {
+                var h = a.getAttribute("href").split("/").pop().split("\\").pop().replace(".html", "").toLowerCase();
+                if (h === page) a.classList.add("active");
+            });
+        })();
+    </script>
+<script src="./js/features.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,526 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@700;800&family=Montserrat:wght@500;600;700;800&display=swap');
+
+:root {
+  --primary: #FEA116;
+  ;
+  --light: #F1F8FF;
+  --dark: #0F172B;
+}
+
+/* start base  */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f7f9f9;
+}
+
+a {
+  color: black;
+  text-decoration: none;
+  font-family: Arial, Helvetica, sans-serif;
+  transition-duration: 0.3s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+ul {
+  list-style: none;
+
+}
+
+#header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  height: 78px;
+  padding: 0 5%;
+  background: rgba(255, 255, 255, 0.94);
+  -webkit-backdrop-filter: saturate(180%) blur(14px);
+  backdrop-filter: saturate(180%) blur(14px);
+  box-shadow: 0 6px 28px rgba(15, 23, 43, 0.08);
+}
+
+/* خط ملون رفيع أسفل الهيدر */
+#header::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary), #ffd27a 50%, var(--primary));
+}
+
+/* ----- الشعار ----- */
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 31px;
+  flex-shrink: 0;
+}
+
+.logo a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: auto;
+  font-family: 'Montserrat', 'Cairo', sans-serif;
+  font-weight: 800;
+  line-height: 1.25;
+  background: linear-gradient(90deg, var(--dark) 35%, #d97f00 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+/* أيقونة الأهرامات بجانب الاسم */
+.logo a::before {
+  content: "";
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2032%2032%27%3E%3Cg%20fill%3D%27white%27%3E%3Cpath%20d%3D%27M2%2026%2013%207l11%2019z%27/%3E%3Cpath%20d%3D%27M14.5%2026%2022.5%2012l8%2014z%27%20fill-opacity%3D%27.72%27/%3E%3Ccircle%20cx%3D%2725.5%27%20cy%3D%276.5%27%20r%3D%272.7%27/%3E%3C/g%3E%3C/svg%3E") center / 30px no-repeat, linear-gradient(135deg, #FEA116, #ff7a18);
+  box-shadow: 0 8px 18px rgba(254, 161, 22, 0.45), inset 0 -3px 0 rgba(0, 0, 0, 0.08);
+  transition: transform 0.4s ease;
+}
+
+.logo a:hover::before {
+  transform: rotate(-8deg) scale(1.08);
+}
+
+/* ----- القائمة ----- */
+header nav, #header nav {
+  flex: 1;
+}
+
+ul.nav-content {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 0;
+}
+
+.nav-content li a {
+  position: relative;
+  padding: 11px 18px;
+  border-radius: 999px;
+  border: none;
+  font-family: 'Montserrat', 'Cairo', Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  color: var(--dark);
+  box-shadow: none;
+  transform: none;
+  transition: background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* خط برتقالي بيتحرك تحت اللينك عند المرور عليه */
+.nav-content li a::after {
+  content: "";
+  position: absolute;
+  left: 18px;
+  right: 18px;
+  bottom: 6px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--primary);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.3s ease;
+}
+
+.nav-content li a:hover {
+  color: #b86f00;
+  background-color: transparent;
+  border: none;
+}
+
+.nav-content li a:hover::after {
+  transform: scaleX(1);
+}
+
+/* الصفحة الحالية */
+.nav-content li a.active {
+  background-color: var(--primary);
+  color: #fff;
+  box-shadow: 0 8px 18px rgba(254, 161, 22, 0.4);
+}
+
+.nav-content li a.active::after {
+  display: none;
+}
+
+/* زرار Login بشكل مميز */
+.nav-content li a[href$="Login.html"] {
+  margin: 0 6px;
+  padding: 10px 22px;
+  border: 2px solid var(--primary);
+  color: #b86f00;
+}
+
+.nav-content li a[href$="Login.html"]::after {
+  display: none;
+}
+
+.nav-content li a[href$="Login.html"]:hover {
+  background-color: var(--primary);
+  color: #fff;
+  box-shadow: 0 8px 18px rgba(254, 161, 22, 0.35);
+}
+
+.nav-content li a[href$="Login.html"].active {
+  background-color: var(--primary);
+  color: #fff;
+}
+
+.search {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.search input {
+  height: 40px;
+  border-radius: 20px;
+  width: auto;
+  flex-grow: 0;
+  transition-duration: 0.3s;
+  border: none;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.search input:focus {
+  flex-grow: 1;
+  outline: none;
+  border: 2px solid var(--dark);
+  border-radius: 10px;
+}
+
+/* موبايل وتابلت */
+@media (max-width: 860px) {
+  #header {
+    position: relative;
+    flex-direction: column;
+    height: auto;
+    gap: 10px;
+    padding: 14px 4% 18px;
+  }
+
+  .logo {
+    font-size: 27px;
+  }
+
+  .logo a::before {
+    width: 40px;
+    height: 40px;
+    background-size: 26px;
+  }
+
+  ul.nav-content {
+    justify-content: center;
+    gap: 2px;
+  }
+
+  .nav-content li a {
+    padding: 8px 13px;
+    font-size: 14px;
+  }
+
+  .nav-content li a[href$="Login.html"] {
+    padding: 7px 16px;
+    margin: 0 3px;
+  }
+}
+
+/* ===== لمسات عامة تخلي الموقع أكثر احترافية ===== */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--primary);
+  color: #fff;
+}
+
+/* شكل شريط التمرير */
+::-webkit-scrollbar {
+  width: 11px;
+}
+
+::-webkit-scrollbar-track {
+  background: #eef2f7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(var(--primary), #ff7a18);
+  border-radius: 10px;
+  border: 2px solid #eef2f7;
+}
+
+/* إطار واضح للتنقل بالكيبورد */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid rgba(254, 161, 22, 0.6);
+  outline-offset: 3px;
+}
+
+/* مسار الصفحة (Home / Contact) فوق صورة الهيدر */
+.page-header .breadcrumb a {
+  display: inline;
+  color: #fff;
+  opacity: 0.85;
+}
+
+.page-header .breadcrumb a:hover {
+  color: var(--primary);
+  opacity: 1;
+}
+
+/* end header */
+
+
+/* start footer */
+
+/* From Uiverse.io by david-mohseni */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.footer {
+  background-color: var(--dark);
+  color: #fff;
+  padding: 50px 0 20px;
+  font-family: 'Arial', sans-serif;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 0 20px;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 250px;
+  max-width: 300px;
+}
+
+.footer-logo {
+  font-size: 35px;
+  margin-bottom: 20px;
+  color: var(--primary);
+}
+
+.footer-logo i {
+  color: var(--primary);
+  margin-right: 10px;
+}
+
+.footer-section h4 {
+  font-size: 20px;
+  margin-bottom: 25px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--primary);
+  display: inline-block;
+  width: 70%;
+  text-align: center;
+  color: var(--light);
+}
+
+.footer-links {
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  color: var(--light);
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: var(--primary);
+  padding-left: 8px;
+}
+
+.contact-info {
+  margin-top: 20px;
+}
+
+.contact-info div {
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+}
+
+.contact-info i {
+  margin-right: 10px;
+  color: var(--primary);
+}
+
+.social-links {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.social-links a {
+  color: var(--light);
+  font-size: 24px;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  transform: translateY(-3px);
+  color: var(--primary);
+}
+
+.copyright {
+  text-align: center;
+  margin-top: 50px;
+  padding-top: 20px;
+  border-top: 1px solid var(--light);
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+  }
+}
+
+
+.wrapper {
+  display: inline-flex;
+  list-style: none;
+  height: 120px;
+  width: 100%;
+  padding-top: 40px;
+  font-family: "Poppins", sans-serif;
+  justify-content: flex-start;
+}
+
+.wrapper .icon {
+  position: relative;
+  background: var(--primary);
+  border-radius: 50%;
+  margin: 10px;
+  width: 50px;
+  height: 50px;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .icon a svg {
+  transition: 0.3s;
+  color: var(--light);
+}
+
+.wrapper .icon:hover a svg {
+  color: var(--dark);
+}
+
+
+.wrapper .tooltip {
+  position: absolute;
+  top: 0;
+  font-size: 14px;
+  background: #fff;
+  color: #fff;
+  padding: 5px 8px;
+  border-radius: 5px;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .tooltip::before {
+  position: absolute;
+  content: "";
+  height: 8px;
+  width: 8px;
+  background: #fff;
+  bottom: -3px;
+  left: 50%;
+  transform: translate(-50%) rotate(45deg);
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .icon:hover .tooltip {
+  top: -45px;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.wrapper .icon:hover span,
+.wrapper .icon:hover .tooltip {
+  text-shadow: 0px -1px 0px rgba(0, 0, 0, 0.1);
+}
+
+.wrapper .facebook:hover,
+.wrapper .facebook:hover .tooltip,
+.wrapper .facebook:hover .tooltip::before {
+  background: var(--primary);
+  color: var(--dark);
+}
+
+.wrapper .twitter:hover,
+.wrapper .twitter:hover .tooltip,
+.wrapper .twitter:hover .tooltip::before {
+  background: var(--primary);
+  color: var(--dark);
+}
+
+.wrapper .instagram:hover,
+.wrapper .instagram:hover .tooltip,
+.wrapper .instagram:hover .tooltip::before {
+  background: var(--primary);
+  color: var(--dark);
+}
+
+body>div>footer>div.footer-container>div:nth-child(4)>ul>li.icon.facebook a {
+  color: var(--light);
+}
+
+
+/* end footer */
+
+/* إخفاء تويتر من قسم Follow Us */
+.wrapper .icon.twitter {
+  display: none !important;
+}
